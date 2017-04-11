@@ -36,9 +36,10 @@ PHP files that are needed to make the contact form function are located here. In
 - `./` (i.e. the directory itself) is the home directory of all your `.pug` files
 - `components` contains reusable Pug components
 - `layout` contains header and footer layouts
-- `pages` is a directory for the pages source
+- `mixing` contains reusable mixins
+- `modals` contains the source of modals used throughout the theme
+- `section` is a directory for the sections source
 
 #### `sass`
 - `./` contains the main `nana.scss` file as well as all of its components
 - `components` holds styles for various components of the theme
-- `pages` contains page-specific styles
