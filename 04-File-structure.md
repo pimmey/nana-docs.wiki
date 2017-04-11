@@ -36,7 +36,7 @@ PHP files that are needed to make the contact form function are located here. In
 - `./` (i.e. the directory itself) is the home directory of all your `.pug` files
 - `components` contains reusable Pug components
 - `layout` contains header and footer layouts
-- `mixing` contains reusable mixins
+- `mixin` contains reusable mixins
 - `modals` contains the source of modals used throughout the theme
 - `section` is a directory for the sections source
 
